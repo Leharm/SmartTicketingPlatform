@@ -20,3 +20,6 @@ pip install -r requirements.txt
 echo "Starting Flask server on http://localhost:5000"
 python app.py
 
+
+
+
